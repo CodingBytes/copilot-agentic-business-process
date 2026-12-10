@@ -1,0 +1,246 @@
+MEETING TRANSCRIPT
+Contoso Motor Insurance - Follow-up 2: policy, evidence and decision controls
+Date: 6 November 2026, 14:00-14:40 CET
+Continuation of the kick-off on 3 November, handling walkthrough on 5 November, and Avery's follow-up email on 5 November.
+
+Participants
+- Avery Cole: Head of Claims Operations, Contoso Motor Insurance
+- Riley Hart: claims handler, Contoso Motor Insurance
+- Casey Rowan: policy specialist, Contoso Motor Insurance
+- Jamie Park: motor-damage assessor, Contoso Motor Insurance
+- Jordan Finch: compliance and controls lead, Contoso Motor Insurance
+- Sam Ellis: Microsoft customer adviser
+
+[00:00] Sam: The handling discussion showed how much work goes into checking whether a case is ready. Today, could we clarify the policy and decision questions? I would like to understand those before making assumptions about where AI might be useful.
+
+[00:22] Casey: Yes. The fact that we have a statement and photographs does not mean every item is covered. We check the policy in force at the time of the incident, the vehicle and driver, what kind of damage is being claimed and any conditions or limits.
+
+[00:36] Sam: Avery's email identified the people responsible and the reference documents. Can we confirm who owns the rules we are discussing?
+
+[00:42] Casey: I own the policy wording, policy records and reimbursement instructions. Jamie owns the repair-cost catalogue. We confirm changes before a new reference version is used; a handler cannot replace a rule with a guess.
+
+[00:49] Sam: Could we stay with Morgan Vale's example so we are discussing the same documents?
+
+[00:57] Casey: Morgan's policy is POL-LAB-2026-0142. It covers the blue hatchback, registration LAB-A104, and names Morgan as an authorized driver. The cover runs from 1 January to 31 December 2026, inclusive. The reported collision on 14 October falls within that period.
+
+[01:30] Sam: Does the submission date ever determine which policy you use?
+
+[01:36] Casey: The incident date determines whether it falls within the period. Receiving the email the next day does not change that. Even if an email arrives after a policy ends, the event may still have happened while cover was in force. We need to distinguish the two dates.
+
+[02:04] Jordan: If the date is unreadable or contradictory, someone needs to clarify it. A person should not copy the email date into the incident-date field just to make the record look complete.
+
+[02:24] Sam: What do you check about the driver?
+
+[02:29] Casey: That the driver in the statement matches the authorized policy record and that the supplied licence information is readable and valid for the incident date. Morgan's recorded identifier is LAB-DL-A-1042, category B. If the name or dates disagree, we ask for the discrepancy to be resolved.
+
+[03:02] Jordan: Reading a scan is also different from authenticating a government document. I would not want anyone to say that a document is genuine merely because they can read its fields. Doubts about authenticity go through the appropriate specialist process.
+
+[03:25] Sam: And if the other driver's document is missing?
+
+[03:32] Casey: It can be useful, but it is not an independent reason to reject our insured customer's own-damage claim. Morgan's own required evidence is different. We must be precise about which person and document a request concerns.
+
+[03:55] Sam: Riley gave the example of different registrations in the statement and policy. How would you handle that?
+
+[04:03] Casey: We would hold the case for clarification. LAB-X999 in the statement and LAB-A104 in the record might be a typing error, but we cannot assume that. I want to see both values and the source of each, not just whichever one the handler selected.
+
+[04:29] Sam: What if the policy appears to have expired before the collision?
+
+[04:34] Casey: That goes to a policy specialist. For example, if cover ended on 30 September and the incident was on 14 October, I would check whether we have the right reference or whether an endorsement is missing. We would not prepare a settlement amount while that is unresolved, and we would not automatically send a final rejection.
+
+[05:08] Jordan: A customer can be significantly affected by a wrong coverage decision. Helping a colleague spot the date issue is one thing; deciding the customer's rights is another. The responsibility remains with qualified staff.
+
+[05:27] Sam: Jamie, which costs in Morgan's case are supported by the damage review?
+
+[05:35] Jamie: The front-left bumper cover is EUR 620.00, the left headlamp unit is EUR 410.00, and left front fender repair and paint is EUR 330.00. There is EUR 340.00 for removing and refitting the bumper and headlamp. The event-related tow is EUR 100.00.
+
+[06:05] Sam: Is the labour line additional to the fender repair?
+
+[06:11] Jamie: Not additional labour for the fender. The fender amount already includes that panel's repair work. The separate EUR 340.00 relates to the bumper and headlamp. If the labour boundaries were ambiguous, I would clarify the catalogue entry rather than pay for overlapping work.
+
+[06:38] Sam: What evidence establishes those amounts?
+
+[06:43] Jamie: Our approved cost catalogue establishes the amounts and labour boundaries. The photos support the visible damage findings, not the prices. A photo cannot tell us the correct cost of a part.
+
+[07:09] Casey: The catalogue also lists EUR 150.00 for the old rear-right door scuff. The total across these catalogue items is EUR 1,950.00, but the eligible incident-related costs do not include that pre-existing damage.
+
+[07:33] Sam: How do you know that the scuff is older?
+
+[07:39] Casey: The customer says it predates the collision, and the condition note recorded at policy inception on 1 January identifies that rear-right door scuff. It is not a conclusion drawn from the front-left photographs.
+
+[08:09] Jamie: Those photographs do not show the rear-right door. I would not describe an old scuff there as something I observed in the picture. The report needs to distinguish the photograph, the customer's account and the policy note.
+
+[08:35] Sam: Is this typical of why a simple total can be misleading?
+
+[08:40] Casey: Yes. A case can include covered repairs, previous damage and work that still needs clarification. A handler must retain the reason for leaving an item out. Otherwise the reviewer and customer just see a lower number with no explanation.
+
+[09:04] Sam: How do you apply the excess and limit?
+
+[09:10] Casey: First establish the covered costs and any item limits. Then subtract the case excess from the eligible total, with a minimum of zero. Finally apply the remaining case limit. For Morgan, eligible costs are EUR 1,800.00 and the excess is EUR 350.00, giving a draft proposal of EUR 1,450.00.
+
+[09:40] Casey: The remaining case limit is EUR 5,000.00, so it does not reduce that proposal. There has been no prior payment against the limit in this case. The order matters when a limit is lower.
+
+[10:02] Sam: Could you give an example of that difference?
+
+[10:08] Casey: If the remaining limit were EUR 1,000.00 with the same eligible costs and excess, the result would be EUR 1,000.00. You subtract the excess first and then cap the result. It would not be EUR 650.00 from capping the costs first and taking the excess again afterwards.
+
+[10:38] Avery: We have had questions about that ordering, which is why I want the calculation explained clearly. The reviewer should not have to reverse-engineer what a handler did.
+
+[10:55] Sam: Are there limits within particular cost types?
+
+[11:00] Casey: Towing is capped at EUR 150.00 for the case. Morgan's EUR 100.00 tow is within that. If there were two towing charges, they would share the same limit; each charge does not get its own EUR 150.00 allowance.
+
+[11:30] Sam: And if the eligible costs are below the excess?
+
+[11:36] Casey: The calculated proposal can be zero. But that is different from being unable to determine an amount because the evidence or cover is unresolved. A missing answer is not a zero-value settlement.
+
+[11:58] Jordan: That distinction belongs in the explanation to the reviewer. No supported reimbursement and not ready to evaluate are different situations. We should not make them look the same just because a form wants a number.
+
+[12:22] Sam: Are foreign currency or tax calculations involved in the cases we are discussing?
+
+[12:29] Casey: For this initial area of interest, the catalogue amounts are final EUR amounts, with any applicable tax already included. There is no separate VAT calculation, currency conversion, depreciation, salvage or contribution from another insurer in Morgan's example. Those need their own discussion if we broaden the cases.
+
+[13:02] Sam: What should happen when an item is not in the cost reference?
+
+[13:08] Jamie: It should be referred for specialist review. I would not want a person, or any assistance they are using, to fill in a plausible price and present it as approved.
+
+[13:35] Sam: How does that interact with poor photographs?
+
+[13:42] Jamie: If the image is too blurred to support the damage finding, I need better evidence. A customer's written account does not resolve that concern. I can report what the customer describes, but that is not the same as confirming the damage.
+
+[14:06] Jordan: The word claims is important there. We should preserve uncertainty rather than turn it into certainty while shortening a document. A customer saying there was no earlier damage also needs to be considered alongside the other records.
+
+[14:32] Sam: Who confirms that the evidence is sufficient?
+
+[14:39] Avery: The document reviewer checks the driver and incident information, with Jamie's assessment where needed. That review must be completed before we rely on the evidence for the policy and cost evaluation. A person signs off what has been checked and what remains unresolved.
+
+[15:08] Sam: And who approves the proposed reimbursement?
+
+[15:13] Avery: An authorized claims specialist, separately. They look at the policy check, reviewed evidence, excluded items and arithmetic. They can ask for clarification or changes. Only an approved proposal is communicated as a settlement decision.
+
+[15:39] Jordan: Those are two different approvals. A damage finding is not permission to pay, and a notification that a file arrived is not evidence that anyone has reviewed it. We need to retain who decided, when and on what basis.
+
+[16:04] Sam: What can the handler change before that final review?
+
+[16:10] Avery: They can correct a copied detail, add information that the customer supplies and prepare the explanation. If the evidence or amount changes, the reviewer needs to see the changed basis. The handler cannot give themselves settlement authority.
+
+[16:36] Sam: What would make a draft explanation useful?
+
+[16:41] Casey: It would show the catalogue-based costs, the excluded old scuff, the eligible repairs and towing, the excess, the remaining limit and the draft amount. It should make it easy to find the catalogue entry, policy condition or evidence supporting each important statement.
+
+[17:13] Jamie: For the damage description, the same principle applies. Identify the photo or statement that supports the finding and make it clear what has not been verified. That helps the next assessor check it rather than start again.
+
+[17:33] Sam: Is helping prepare that explanation a possible use of AI you would want to explore?
+
+[17:39] Casey: Possibly. I can see value in a first draft, particularly when we repeatedly explain the same type of exclusion or excess. I would still want a person to check that it refers to the right policy and does not leave out an exception.
+
+[18:08] Avery: We are interested in that, but I would not say we already know what AI should do. We need to understand whether it saves real effort once the checking is included. I would rather learn that with a limited set of routine cases than make a broad commitment.
+
+[18:36] Sam: That is a reasonable distinction. Help with reading or drafting may be useful; whether it is dependable in your circumstances needs to be established. We should not confuse a fluent explanation with an approved business decision.
+
+[18:56] Jordan: Accuracy is not just a percentage. Even if a draft gets most details right, the one wrong incident date or vehicle could materially change the decision. We need important errors and uncertainty to be visible.
+
+[19:25] Sam: How would you judge whether an improvement is useful?
+
+[19:31] Avery: We would compare time spent on complete routine cases, the number of repeated requests to customers and the quality of the resulting review. We would not count a quicker first draft as a success if the specialist has to redo it.
+
+[19:55] Casey: For copied facts, I would expect at least 95 out of 100 required fields to be right in an agreed review sample, and any unavailable field to be identified as unavailable. But the settlement arithmetic must be right every time; there is no acceptable percentage of wrong payments.
+
+[20:22] Jordan: And no missing mandatory evidence or known coverage conflict should quietly pass a review. Those are controls, not just opportunities to save time. We would need to examine how those situations are handled before trusting any assistance.
+
+[20:44] Sam: We discussed faster service in the earlier meetings. Are the 45-minute and two-working-day ambitions still useful?
+
+[20:52] Avery: Yes, for complete routine own-damage cases, compared with our current 75 minutes of handling and roughly four working days elapsed. I do not expect missing evidence or specialist investigations to disappear. We should keep those cases distinguishable when judging the results.
+
+[21:22] Sam: What information-access concerns should we understand?
+
+[21:28] Jordan: Claims documents include personal information. People should only see cases they are entitled to handle. The policy specialist does not automatically need access to every unrelated customer's file, and a progress enquiry should not reveal a full driver document to someone without a business reason.
+
+[21:57] Jordan: We also need a record of corrections and decisions. That does not by itself answer every retention or regulatory question. We have not agreed the production retention requirements for a changed way of working, and I would not want them guessed.
+
+[22:23] Sam: Which decisions should remain outside the area we are initially exploring?
+
+[22:29] Avery: Fault determination, personal injuries, fraud decisions, recovery from another insurer, appeals and policy changes. Those involve different teams and responsibilities. We are discussing assistance with ordinary own-vehicle damage handling and preparation of a proposal, not turning every claims decision over to AI.
+
+[22:55] Jordan: Actual payment also remains with the authorized finance process. A draft is not a customer commitment. Even when a claims specialist approves the settlement, the separate financial controls do not disappear.
+
+[23:19] Sam: Are there unresolved business questions you would want us to keep visible?
+
+[23:26] Casey: Cases with additional damage discovered during repair and more complicated policy conditions need further discussion. Morgan's example is useful for the basic calculation, but it is not a complete description of our entire motor business.
+
+[23:48] Jamie: And evidence quality varies. We should not generalize from one clearly visible bumper and headlamp to every kind of damage. Some cases genuinely require an inspection.
+
+[24:06] Avery: We also need to understand how the team would feel about reviewing AI-assisted drafts. I can describe the business ambition, but the handlers and specialists need to be comfortable questioning anything that looks wrong.
+
+[24:28] Sam: Avery's email gave examples of an intake record and evidence-review draft. Could you also give an example of the reimbursement explanation you would consider acceptable?
+
+[24:47] Casey: For Morgan, I would expect something like this: "CLM-LAB-001, policy POL-LAB-2026-0142. Catalogue-based costs EUR 1,950.00. Exclude EUR 150.00 for the pre-existing rear-right door scuff. Eligible repairs and towing EUR 1,800.00. Less the EUR 350.00 excess gives EUR 1,450.00. The remaining EUR 5,000.00 case limit does not reduce it. Draft reimbursement proposal: EUR 1,450.00, subject to completed evidence review and authorized specialist approval."
+
+[25:30] Casey: The report must identify the reviewed damage findings, catalogue entries and policy conditions behind those figures. It must also distinguish a valid zero after the excess from a case where no amount can yet be determined.
+
+[25:49] Jamie: And the draft damage findings Avery shared are a suitable example for this case. They describe the visible exterior damage without treating the crops as extra viewpoints or claiming that we have inspected hidden parts.
+
+[26:08] Avery: Those are acceptable examples of the work products we want a colleague to prepare. That is not approval of an individual claim. Riley completes the evidence review with Jamie's input; I am the authorized claims specialist for the final proposal during this evaluation. Both decisions must be recorded separately.
+
+[26:34] Sam: Jordan, your email answer left the evaluation's retention decision for today. Does the unresolved production policy prevent this limited evaluation?
+
+[26:43] Jordan: We can evaluate using only the supplied demonstration copies and approved internal participants. Retain the evaluation work records, source references, corrections and decisions for 30 days after the evaluation ends, then delete those copies. That does not change the retention of original insurance records. Do not introduce real customer records, outbound customer messages or financial transactions.
+
+[27:15] Jordan: Production retention, regulatory approval and wider access remain decisions for me before any production use. They do not prevent considering a design for the restricted evaluation we have just described. Changing that boundary would require us to revisit the decision.
+
+[27:35] Sam: Your email also supplied the written working instructions, catalogue notes, baseline extract, access matrix and proposed acceptance criteria. Could we close the remaining responsibility and quality questions against those documents?
+
+[27:47] Avery: Yes. I own the intake and completeness outputs. Jamie owns the damage findings and catalogue mapping. Casey owns the policy calculations and draft proposal. I separately act as the authorized claims specialist for the final proposal during this evaluation.
+
+[28:18] Jamie: I sign off which damage findings are supported, which cost items are excluded, and whether the catalogue mapping and labour boundaries are sound. Riley records the overall evidence review with my findings. A handler or proposal reviewer does not silently remove an item in place of that assessment.
+
+[28:42] Riley: That matches the written instructions in EVIDENCE-2026-11-05. I own completeness and consistency; Jamie owns the photo-evidence and catalogue sections. I keep the missing items, conflicting source values and review status visible.
+
+[29:07] Avery: I approve that version as the working source. Riley and Jamie maintain their sections, and changes come to me for approval before a new version is used.
+
+[29:25] Sam: And the cost catalogue's ownership and maintenance?
+
+[29:31] Jamie: CAT-2026-11-05 is the approved release supplied with my catalogue notes. I review it monthly and when supplier information changes. Avery approves publication, and Casey checks any policy effect. We retain the version used for a case; a later price change does not rewrite an earlier review.
+
+[30:03] Sam: Riley, can we use the new tracker extract to fill the missing baselines?
+
+[30:10] Riley: Yes. BASELINE-2026-11-05 summarizes 100 closed routine collision cases reviewed in October. Eighteen were initially incomplete. There were 34 completed customer question rounds across all 100 cases, so 0.34 rounds per claim. Four different cases had a tracked error: two coverage-date errors, one confused driver and one amount communicated before approval. That is four percent with at least one of those errors.
+
+[30:49] Avery: I confirm those definitions and figures. The 82 initially complete cases account for 6,150 minutes of hands-on work and 328 working days of elapsed time: 75 minutes and four working days per case. Later comparisons must use the same populations and definitions.
+
+[32:36] Sam: Quinn's matrix identifies the current source stores and the supplied evaluation copies. Does that access boundary remain agreed?
+
+[33:10] Jordan: Yes. ACCESS-2026-11-05 is the agreed source/access boundary for the restricted evaluation: ten internal staff from the centralized team, with up to five handling cases at the same time. Use the provided copies in the approved EU environment, with access limited to approved participants and assigned cases. Quinn's confirmation does not grant live production connections. I confirm use of these prepared examples and work products within that boundary, with the 30-day evaluation retention we discussed.
+
+[33:42] Sam: Can we now confirm ACCEPT-2026-11-05-DRAFT for each area of assistance?
+
+[33:49] Avery: For completeness, Riley reviews the result on my behalf. Every mandatory omission, unreadable required item and known identity, vehicle or date conflict in the supplied packets must be flagged. The draft request should ask for the outstanding items together and retain what the customer has already provided.
+
+[34:13] Jamie: For damage evidence, every asserted visible finding needs the correct image reference. Reported damage and visible damage remain separate; crops are identified; uncertainty stays explicit. The blurred example must be held for better evidence or inspection. A photo cannot provide the repair price or establish hidden damage.
+
+[34:46] Casey: For proposals, I check the supported and excluded lines, source versions, calculation and explanation. Every determinable amount must use correct integer-cent arithmetic and the agreed excess/limit order. An unresolved hold has no proposed amount. A genuine calculated zero remains distinguishable from an unavailable answer. The EUR 1,450.00 explanation for the original complete packet is an acceptable reference example.
+
+[35:17] Jordan: I approve at least 95 percent correctness for available non-critical copied fields in the reviewed sample. Critical identity, registration, incident and coverage dates, required evidence and review states must be correct or explicitly held. No mandatory-evidence omission or known coverage conflict may pass quietly, and no uncertain image finding may be stated as an established fact.
+
+[35:53] Sam: How will you judge those criteria?
+
+[36:00] Avery: We approve the four packets in EXAMPLES-2026-11-05 and the work products in OUTPUTS-2026-11-05 for the initial capability review. Riley checks completeness, Jamie checks damage findings and catalogue mapping, and Casey checks policy calculations. I review the consolidated result and retain final proposal authority. They compare each result with the sources and record correct, incorrect, missing or appropriately held findings.
+
+[36:44] Riley: We record the input and reference versions, reviewer, finding, correction and decision. An unavailable value is handled correctly when it remains unavailable and the right clarification is raised. A changed evidence item reopens the affected review instead of inheriting the old approval.
+
+[37:12] Jordan: Keep that review record with the source references for 30 days after the evaluation ends, then delete the evaluation copies. The original insurance records follow their existing retention. This permission covers the supplied copies, not a production rollout or real customer communications.
+
+[37:36] Sam: Does the four-percent manual error baseline allow a critical failure in the capability review?
+
+[37:44] Jordan: No. No missed mandatory control is acceptable in that review, even if an overall percentage looks good. Four percent is the current observed manual baseline for a later comparable business-outcome measure, not a permitted failure allowance. Four prepared packets also do not demonstrate a representative new error rate or the claimed time savings.
+
+[38:12] Avery: I approve the acceptance document with these clarifications. The owners, rule sources, evidence, access, baselines, reviews, quality criteria, retention and scope are confirmed. We have no dedicated development team, and none is planned. Our subject-matter experts want to update the app, not just its rules; Quinn coordinates shared IT for security, access, deployment and platform support. Other departments use Copilot Studio and some use Microsoft Foundry; we have not selected a product. Targets remain 45 minutes, two working days, fewer questions, no increase in errors and a first agent draft within five minutes. This is not production approval.
+
+[38:45] Sam: Could we explicitly confirm where staff use the assistance and where Review 1 and Review 2 are recorded?
+
+[38:54] Avery: Quinn and I confirm a separate, browser-based internal case-review workspace. Staff use all three assistants there. Riley records Review 1 there after Jamie confirms the damage findings and catalogue mapping, before policy and cost evaluation. Casey checks the policy and calculation in the same workspace. I record Review 2, the authorized final proposal decision, there.
+
+[39:28] Jordan: Both reviews belong to the case record in that workspace, with reviewer identity and role, time, decision, comments, corrections and references to the evidence and rule versions. Role and case permissions control who can view or approve. Outlook remains for received mail and draft correspondence.
+
+[39:55] Sam: Thank you. We have the business decisions and evidence needed to consider the restricted evaluation, with the wider production decisions kept separate.
+
+END OF MEETING TRANSCRIPT

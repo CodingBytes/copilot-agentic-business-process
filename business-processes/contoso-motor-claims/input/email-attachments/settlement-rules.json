@@ -1,0 +1,68 @@
+{
+  "ruleset_id": "CONTOSO-MOTOR-LAB-1",
+  "schema_version": "1.0",
+  "synthetic": true,
+  "currency": "EUR",
+  "money_representation": "integer_cents",
+  "tax_treatment": "supplied final amounts; no separate VAT calculation",
+  "required_evidence": [
+    "claim_email",
+    "insured_driver_licence",
+    "incident_statement",
+    "readable_collision_photos"
+  ],
+  "optional_evidence": ["other_driver_licence"],
+  "eligibility_checks": [
+    "policy_exists",
+    "incident_date_inside_inclusive_coverage_period",
+    "insured_vehicle_registration_matches",
+    "insured_driver_matches_authorized_record",
+    "insured_driver_licence_readable_and_valid_on_incident_date",
+    "required_evidence_readable_and_consistent",
+    "document_review_explicitly_approved"
+  ],
+  "cost_checks": [
+    "positive_integer_quantity",
+    "nonnegative_integer_unit_cost_cents",
+    "supported_catalogue_code",
+    "approved_catalogue_unit_cost_applied",
+    "no_duplicate_or_overlapping_labour",
+    "incident_related_or_explicitly_excluded",
+    "item_sub_limits_applied_before_aggregation"
+  ],
+  "calculation_steps": [
+    "sum_reviewed_catalogue_line_totals",
+    "exclude_established_pre_existing_items",
+    "apply_towing_sub_limit_to_aggregate_eligible_towing",
+    "sum_remaining_eligible_costs",
+    "subtract_case_excess",
+    "floor_result_at_zero",
+    "cap_at_remaining_case_limit"
+  ],
+  "formula": "proposal_cents = min(max(eligible_costs_cents - excess_cents, 0), remaining_case_limit_cents)",
+  "holds": {
+    "missing_required_evidence": "NEEDS_INFORMATION",
+    "conflicting_identity_or_vehicle": "NEEDS_INFORMATION",
+    "expired_or_unknown_policy": "POLICY_REVIEW_REQUIRED",
+    "insufficient_damage_evidence": "EVIDENCE_REVIEW_REQUIRED",
+    "unknown_cost_or_ambiguous_labour": "COST_REVIEW_REQUIRED"
+  },
+  "blocked_proposal_cents": null,
+  "duplicate_delivery": {
+    "key": "internet_message_id",
+    "behavior": "retain one case; record repeated delivery without repeating human tasks",
+    "does_not_merge_distinct_messages": true
+  },
+  "human_gates": [
+    {
+      "gate_id": "document_review",
+      "required_before": "policy_and_cost_evaluation"
+    },
+    {
+      "gate_id": "settlement_review",
+      "required_before": "final_mock_settlement_artifact"
+    }
+  ],
+  "payment_execution": "disabled",
+  "automatic_final_rejection": "disabled"
+}

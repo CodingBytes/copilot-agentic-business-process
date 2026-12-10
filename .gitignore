@@ -9,8 +9,7 @@
 .$*.drawio.bkp
 **/.$*.drawio.bkp
 
-# Work-in-progress business process and its Workflow Console widget, kept local
-business-processes/contoso-motor-claims/
+# Work-in-progress Workflow Console widget for contoso-motor-claims, kept local
 core/codeapps/workflow-console/src/features/tasks/widgets/contoso-motor-claims/
 core/codeapps/workflow-console/tests/contoso-motor-claims-*
 core/codeapps/workflow-console/tests/damage-report-review.*

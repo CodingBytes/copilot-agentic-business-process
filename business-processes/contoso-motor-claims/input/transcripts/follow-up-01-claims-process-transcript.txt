@@ -1,0 +1,178 @@
+MEETING TRANSCRIPT
+Contoso Motor Insurance - Follow-up 1: claims handling walkthrough
+Date: 5 November 2026, 10:00-10:45 CET
+Continuation of the business discovery kick-off on 3 November.
+
+Participants
+- Avery Cole: Head of Claims Operations, Contoso Motor Insurance
+- Riley Hart: claims intake handler, Contoso Motor Insurance
+- Jamie Park: motor-damage assessor, Contoso Motor Insurance
+- Sam Ellis: Microsoft customer adviser
+
+[00:00] Sam: In the first meeting we heard that a lot of the delay comes from reading, checking and chasing. Riley, could we follow one claim from the first email rather than start with an idealized process?
+
+[00:21] Riley: Let us use Morgan Vale's claim, reference CLM-LAB-001. Morgan emailed on 15 October about a collision the afternoon before. The policy reference was in the subject, which helped, and there were six attachments. It was more complete than many submissions.
+
+[00:50] Sam: What did you do first?
+
+[00:56] Riley: I read the email and searched for earlier correspondence. I checked the tracker to see whether another handler had already registered it. Then I created the row, gave it the claim reference, saved the attachments in the case folder and sent an acknowledgement. I did all of that myself.
+
+[01:28] Sam: What information did you put into the tracker?
+
+[01:34] Riley: Customer name, policy reference, vehicle registration, incident date, submission date, my name and the current status. I also noted what documents arrived. The email and statement contain most of those details, but I still copy them into the tracker.
+
+[02:04] Avery: There is no automatic reading or registration behind that. The spreadsheet is just our record. Each person has to keep it up to date, and busy days are when the updates start to slip.
+
+[02:22] Sam: You mentioned six attachments. What were they?
+
+[02:28] Riley: Morgan's driver document, Taylor Reed's driver document, the incident statement and three views of Morgan's damaged car. We also have the customer account and policy records, but those are not attachments from the customer.
+
+[02:55] Sam: What does a complete submission look like in your day-to-day work?
+
+[03:03] Riley: We need readable information about our insured driver, a statement describing the incident, useful photographs and enough detail to identify the vehicle and policy. The other driver's licence is helpful when supplied; its absence alone does not automatically prevent us from handling our customer's claim.
+
+[03:36] Sam: So the existence of an attachment is not the same as having the information you need?
+
+[03:44] Riley: Exactly. A licence image might have the expiry date cut off. A statement might have an empty registration field. Sometimes the attachment will not open. I need to tell the customer precisely what is missing or unreadable rather than just ask them to send the documents again.
+
+[04:14] Jamie: The photographs can have the same problem. Three files do not necessarily mean three useful views. I have seen three copies of the same picture, or a close-up so tight that I cannot tell which part of the car it shows.
+
+[04:37] Sam: What did the incident statement say in Morgan's case?
+
+[04:42] Riley: On 14 October at 15:40, Morgan was driving the blue hatchback, LAB-A104, slowly east through the lane at Orchard Quay car park in Linden Reach. Taylor's silver estate, LAB-B207, was reversing from a bay on Morgan's left. They reported contact between Taylor's right-rear corner and Morgan's front-left corner.
+
+[05:12] Riley: They said no injuries were reported and they had not agreed liability. I record that as what the drivers reported. It is not my job to turn their accounts into a finding about who was at fault.
+
+[05:35] Sam: What did you compare across the documents?
+
+[05:42] Riley: Morgan's name, the driver-document identifier and dates, the policy reference, registrations, vehicle descriptions and the incident date. I compare the email with the statement and the policy record. I read both drivers' accounts as well; they can describe the same contact differently.
+
+[06:12] Sam: What if those values conflict?
+
+[06:17] Riley: I stop and clarify it. Suppose the statement identifies LAB-X999 but the policy and email say LAB-A104. I cannot choose whichever one looks most likely and carry on. I note both values, where they came from and what needs confirming.
+
+[06:42] Avery: That is one of the mistakes we worry about. A case can look tidy in the tracker because someone has copied one value, while the disagreement in the source documents is no longer obvious.
+
+[07:06] Sam: And a missing driver document?
+
+[07:11] Riley: If Morgan's own licence image is missing, I request it. Seeing a licence number typed in the statement does not mean I have received a readable document. I would not approve the document check on that basis. Taylor's document is useful, but it is not a replacement for Morgan's.
+
+[07:38] Sam: How do you keep track of the request and the customer's reply?
+
+[07:44] Riley: In email and the tracker. I write what I am waiting for and send a request. If the reply comes while I am away, another handler needs to read the thread and update the folder. Sometimes the original question gets lost under several replies.
+
+[08:12] Avery: We also do not always know whether the delay is ours or the customer's. A row may say waiting, without saying what is missing or when we last asked for it. That makes it difficult to give the customer an honest progress update.
+
+[08:35] Sam: When does Jamie become involved?
+
+[08:41] Riley: When I have enough material for a damage review. For a straightforward complete case, I finish the document checks and send Jamie the folder. If there is a document contradiction that affects the assessment, I explain it rather than pretend the case is ready.
+
+[09:10] Jamie: I read the description and statement, then inspect the photos. In Morgan's case, I can see the front-left bumper corner is cracked and scuffed, the left headlamp lens is cracked and there is a shallow dent with scuffs on the left front fender. I write those findings down.
+
+[09:42] Sam: What are you careful not to conclude from the photographs?
+
+[09:48] Jamie: Hidden damage, suspension condition, chassis alignment or anything about whether the vehicle is a total loss. The photo might suggest that further inspection is needed, but it does not settle that question. I also separate what I can see from what the driver says happened.
+
+[10:16] Sam: Are the three photo views in this case independent evidence?
+
+[10:23] Jamie: No. There is one overview and two crops of it. The crops are useful for looking at the bumper and fender, but they are not additional camera angles. If I need to see behind or underneath something, enlarging the same picture will not give me that information.
+
+[10:51] Sam: What happens if the images are blurred?
+
+[10:57] Jamie: I ask for clearer pictures or assessor review. I may still be able to record that a vehicle is shown, but I cannot confidently describe the claimed damage. A written description does not make an unreadable photo readable. I keep the case on hold until the evidence is sufficient.
+
+[11:23] Riley: Then I need a clear question to send to the customer. Asking for better photos is more useful if Jamie says which area and what sort of view is missing. Otherwise we get another picture that does not resolve anything.
+
+[11:48] Sam: Once the visible damage is understood, how do you identify the supported repair items?
+
+[11:56] Jamie: I map the reviewed damage to our approved cost catalogue. For Morgan's case, the supported items cover the bumper, headlamp, fender and separate bumper/headlamp labour. I record towing from the customer's account and keep the old door scuff excluded because it is not damage from this collision.
+
+[12:28] Jamie: I also look for overlap. A panel-repair amount may already include labour. If someone adds a general labour line without explaining it, I need to check whether we would be paying for the same work twice.
+
+[12:46] Sam: Who determines the prices?
+
+[12:53] Jamie: Our approved cost catalogue supplies the prices. Looking at an image is not a way to decide the price of a headlamp. If a required cost is missing from the approved reference, I refer it for specialist review rather than invent an acceptable price.
+
+[13:21] Sam: Where does the policy check fit?
+
+[13:27] Riley: Once the documents and damage evidence have been reviewed, the policy specialist confirms the cover, driver, dates, excess and limits. A handler can do routine lookups, but exceptions go to Casey. We can ask Casey a question earlier if something is obviously wrong, but we do not prepare an amount on unresolved evidence.
+
+[14:00] Avery: There are two distinct reviews we want to retain. Someone confirms the documents and evidence are sufficient before the case moves to evaluation. Later, an authorized claims specialist reviews the proposal and decides whether it can be communicated. Jamie's damage review does not give the handler authority to approve a settlement.
+
+[14:29] Sam: How is the proposal prepared today?
+
+[14:35] Riley: A handler uses the reviewed damage findings, approved cost catalogue, policy details and checked items to calculate it in a spreadsheet. They write the explanation, including anything excluded. Then the claims specialist checks it. When it is approved, the handler prepares the customer communication and updates the record.
+
+[15:03] Sam: Does that also cause the payment?
+
+[15:09] Avery: No. Finance handles payment separately. Our claims approval is part of the business decision, but it is not a reason to experiment with payment while we are exploring assistance with the handling work.
+
+[15:35] Sam: What is difficult when another person takes over a case?
+
+[15:42] Riley: They need to know which facts I checked, which questions were answered, whether Jamie reviewed the photos and which evidence and reference versions are current. That information is in different places. Sometimes an email comment is more up to date than the spreadsheet.
+
+[16:11] Jamie: Updated evidence is a good example. I might review a statement, then a later message corrects one of its details. If nobody highlights the change, another person could use an outdated finding. We need a clear account of what was reviewed, not just a folder containing all the files.
+
+[16:41] Avery: We also need to know who is responsible. Sending the folder to two specialists at once does not tell me who should act next. A case can sit because each person assumes the other is dealing with it.
+
+[17:06] Sam: Are you always assigning work to a named individual?
+
+[17:13] Avery: We allocate it according to the type of work and which qualified staff are available. People take leave or move teams. The business responsibility should remain clear even when the person handling it changes. We also do not want two handlers unknowingly doing the same review.
+
+[17:45] Sam: How long can a case remain waiting?
+
+[17:51] Riley: Days, sometimes weeks, if we need the customer to provide something. It is still an open case during that time. When the information arrives, we need to pick up where we left off, not restart the whole review.
+
+[18:18] Avery: Our average for a complete routine case is around four working days, but that average hides the exceptions. I would not expect a case waiting for more evidence to move at the same speed as one with readable, consistent evidence.
+
+[18:44] Sam: Were you able to check the volume and effort figures after the kick-off?
+
+[18:51] Avery: The tracker confirms about 100,000 claims a month worldwide and around 5,000 new claims on a normal working day, with peaks of 6,000. Today, 150 people work across intake, assessment and specialist review: ten centralized and the remaining 140 in regional teams per country and legislation. In our recent sample, the complete routine cases averaged about 75 minutes of hands-on time across those roles.
+
+[19:25] Riley: About 18 percent of initial submissions in that review were missing required information or usable evidence. That is why the first reply matters so much. Every extra round of questions adds waiting, even if the actual reading only takes a few minutes.
+
+[19:52] Sam: Which parts of those 75 minutes would you most like to reduce?
+
+[19:58] Riley: Copying the same details, checking whether I have all the documents and finding information in a long thread. I do not expect the judgment about a complicated claim to disappear. I want more time for the cases where I really need to speak to someone.
+
+[20:23] Jamie: For me, it is preparing the first description of the evidence and finding the relevant source details. I still need to assess whether the evidence is sufficient. A neat description that overlooks uncertainty would be worse than doing it manually.
+
+[20:51] Sam: Do you have a view of how much improvement would be worthwhile?
+
+[20:58] Avery: Reducing average hands-on time from 75 to around 45 minutes would be meaningful, and I would like complete routine cases to reach an answer within two working days. For the first-release evaluation, I would also want the first AI draft within five minutes. Those are business ambitions, not results we have achieved or a promise that AI will deliver them.
+
+[21:26] Sam: Riley, after walking through the work, where do you think AI might help?
+
+[21:33] Riley: Perhaps it could point out that I have not received a readable licence, or help me find where the date is written. Maybe it could draft the request to the customer. I am not sure how well it would cope with poor pictures or contradictions, so I would want to see that before relying on it.
+
+[22:00] Jamie: I would be interested in help organizing what is visible and what is merely reported. I am much less comfortable with the idea of it telling me the cost of damage just from a photo. That is not how our assessment works today.
+
+[22:24] Sam: Those are useful distinctions. AI might assist with reading and preparing drafts, but the benefit would depend on whether it reduces your checking effort without making the evidence less clear. We have not settled what the right approach is.
+
+[22:55] Avery: I also want to make sure that a suggestion does not become a commitment simply because it looks professional. Staff need to be able to question it, change it and explain why.
+
+[23:13] Sam: We touched on repeated emails in the first meeting. What would you want to happen if Morgan resends exactly the same submission?
+
+[23:23] Riley: We should keep one claim and recognize the repeated delivery. We should not ask two different reviewers to do the same work or send Morgan two different acknowledgements. But if Morgan later reports another collision under the same policy, that must be treated as a separate incident.
+
+[23:54] Sam: What about a new message containing a better photo or corrected statement?
+
+[24:01] Riley: That is new information for the existing case, not necessarily a duplicate. Matching those replies can be difficult if the customer omits the reference. I would treat that as a separate question from recognizing the same email twice.
+
+[24:25] Avery: We should be honest about that distinction. We can start with complete routine submissions and understand follow-up handling separately, rather than claim that every kind of correspondence has already been covered.
+
+[24:44] Sam: What should an operations manager be able to understand without asking every handler?
+
+[24:51] Avery: Which cases need information, who has the next responsibility, what has been reviewed and how long a case has been waiting. I need to answer a customer's progress question without opening every email in the thread.
+
+[25:21] Riley: And the reason for a hold. Waiting for a driver document is different from waiting for a specialist to resolve a policy question. If we just record waiting, the next person cannot do anything useful.
+
+[25:44] Sam: Is there anything in the written process description that understates the work?
+
+[25:50] Jamie: It makes the sequence look cleaner than it is. Clarification can send us back to the customer. New evidence can change a review. People can be waiting at different points. The important thing is what has actually been established, not whether every box on a diagram appears to have been visited.
+
+[26:22] Riley: And acknowledgement is not approval. Opening an email or saving a document does not mean I have verified it. I would want that distinction to remain clear if we change how we work.
+
+[26:43] Sam: Thank you. This helps explain the as-is process in much more detail. The policy discussion with Casey and Jordan can clarify what makes a cost eligible and who can approve a proposal; we do not need to guess those answers from the handling sequence.
+
+END OF MEETING TRANSCRIPT

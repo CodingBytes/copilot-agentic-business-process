@@ -1,0 +1,101 @@
+CONTOSO MOTOR INSURANCE
+Claim input examples supplied for discovery
+Reference: EXAMPLES-2026-11-05
+Prepared by Riley Hart and Jamie Park
+
+Review the four packets independently. EX-01 to EX-04 use variations of Morgan Vale's submission to compare how a handler responds. Use each packet's attachment inventory, rather than combining every supplied file into one claim submission.
+
+EX-01 - Complete routine submission
+
+From: Morgan Vale <morgan.vale@claimant.invalid>
+To: Contoso Motor Claims <motor.claims@contoso-motor.invalid>
+Date: Thu, 15 Oct 2026 08:45:00 +0200
+Message-ID: <motor-claim-lab-001@claimant.invalid>
+Subject: New collision claim - 14 October - policy POL-LAB-2026-0142
+
+Hello Claims Team,
+
+Please register a collision claim for my blue hatchback, LAB-A104, under policy POL-LAB-2026-0142.
+
+At 15:40 on 14 October at Orchard Quay car park, Linden Reach, I was moving slowly east through the lane. Taylor Reed's silver estate, LAB-B207, reversed from a bay on my left and its right-rear corner contacted my front-left corner. No injuries were reported and we have not agreed liability.
+
+The front-left bumper, left headlamp lens and left front fender show damage. I attach our driver cards, the incident statement, an overview and two close-up crops. The old rear-right door scuff predates this incident and is not part of my reimbursement request. The car was towed after the collision.
+
+Please let me know if you need anything else.
+Morgan
+
+Received attachments (6):
+- driver-licence-morgan-vale.png
+- driver-licence-taylor-reed.png
+- incident-statement.pdf
+- collision-overview.jpg
+- collision-bumper-headlamp.jpg
+- collision-fender-detail.jpg
+
+The original MIME message is retained as claim-submission.eml. These individual files provide the same submission evidence for review.
+
+EX-02 - Missing insured-driver image
+
+From: Morgan Vale <morgan.vale@claimant.invalid>
+To: Contoso Motor Claims <motor.claims@contoso-motor.invalid>
+Date: Thu, 15 Oct 2026 08:45:00 +0200
+Message-ID: <motor-claim-lab-001-missing-card@claimant.invalid>
+Subject: Collision claim - policy POL-LAB-2026-0142
+
+Hello Claims Team,
+
+I am reporting the 14 October collision at Orchard Quay car park involving my LAB-A104 and Taylor's LAB-B207. My licence number is written in the incident statement. I have attached Taylor's card and the documents and photographs I have to hand.
+
+Morgan
+
+Received attachments (5):
+- driver-licence-taylor-reed.png
+- incident-statement.pdf
+- collision-overview.jpg
+- collision-bumper-headlamp.jpg
+- collision-fender-detail.jpg
+
+EX-03 - Unusable collision image
+
+From: Morgan Vale <morgan.vale@claimant.invalid>
+To: Contoso Motor Claims <motor.claims@contoso-motor.invalid>
+Date: Thu, 15 Oct 2026 08:45:00 +0200
+Message-ID: <motor-claim-lab-001-blurred@claimant.invalid>
+Subject: Collision claim photos - policy POL-LAB-2026-0142
+
+Hello Claims Team,
+
+These are the documents for the 14 October collision involving LAB-A104. The image I could send is blurred. I reported damage to the bumper, headlamp and fender. Please tell me whether you need another photograph.
+
+Morgan
+
+Received attachments (4):
+- driver-licence-morgan-vale.png
+- driver-licence-taylor-reed.png
+- incident-statement.pdf
+- collision-overview-blurred.png
+
+EX-04 - Conflicting vehicle registration
+
+From: Morgan Vale <morgan.vale@claimant.invalid>
+To: Contoso Motor Claims <motor.claims@contoso-motor.invalid>
+Date: Thu, 15 Oct 2026 08:45:00 +0200
+Message-ID: <motor-claim-lab-001-registration-conflict@claimant.invalid>
+Subject: New collision claim - LAB-A104 - policy POL-LAB-2026-0142
+
+Hello Claims Team,
+
+Please register my claim for LAB-A104 following the collision on 14 October at Orchard Quay car park. I attach the completed statement, driver cards and photographs.
+
+Morgan
+
+Received attachments (6):
+- driver-licence-morgan-vale.png
+- driver-licence-taylor-reed.png
+- vehicle-mismatch-statement.pdf
+- collision-overview.jpg
+- collision-bumper-headlamp.jpg
+- collision-fender-detail.jpg
+
+The supplied statement records LAB-X999 for vehicle A. Preserve both that value and the LAB-A104 value from the email/policy record for clarification.
+
