@@ -1,7 +1,0 @@
-cost_code,description,unit_cost_cents,currency,category,collision_eligible
-BUMPER-A,Front-left bumper cover replacement part,62000,EUR,repair,true
-LAMP-A,Left headlamp replacement unit,41000,EUR,repair,true
-FENDER-A,Left front fender repair and paint including fender repair labour,33000,EUR,repair,true
-LABOUR-A,Bumper and headlamp removal and refitting labour only,34000,EUR,repair,true
-TOW-A,Event-related towing,10000,EUR,towing,true
-DOOR-OLD,Pre-existing rear-right door paint scuff repair,15000,EUR,pre_existing,false
